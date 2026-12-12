@@ -3,207 +3,232 @@
 }
 
 body {
-    margin: 0;
     font-family: Arial, sans-serif;
-    color: #555555;
-    background-color: white;
+    margin: 0;
+    color: #333;
 }
+
 
 header {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 4%;
-    background-color: white;
+    padding: 20px 50px;
+    background-color: #ffffff;
+    
 }
+
 
 header h1 {
-    color: tomato;
-    margin: 0;
-    font-size: 28px;
-}
-
-nav {
-    display: flex;
-    align-items: center;
-    gap: 45px;
+    color: #ed6b5d;
 }
 
 nav a {
-    color: #555555;
     text-decoration: none;
+    color: #555;
+    margin: 0 10px;
 }
 
-button {
-    background-color: #444444;
-    color: white;
+.button {
+    background-color: #444;
+    color: #fff;
+    padding: 8px 16px;
     border: none;
     border-radius: 4px;
-    padding: 8px 18px;
- }
+    cursor: pointer;
+}
 
 .banner {
     display: flex;
-    justify-content: center;
-    gap: 5px;
-    height: 225px;
-    overflow: hidden;
+    gap: 6px;
+    height: 200px;
 }
 
 .banner img {
-    width: 20%;
+    flex: 1;
+    min-width: 0;
     height: 100%;
     object-fit: cover;
-}
-
-main {
-    padding: 0 4%;
-}
-
-.sobre-nosotros {
-    text-align: center;
-    padding-top: 10px;
-}
-
-.frase {
-    font-size: 17px;
-    font-style: italic;
-    margin-bottom: 0;
-}
-
-.autor {
-    font-size: 11px;
-    font-style: italic;
-    margin-top: 2px;
-}
-
-.sobre-nosotros h2 {
-    color: #444444;
-    font-size: 25px;
-    margin: 10px 0 3px;
-}
-
-.subtitulo {
-    font-size: 12px;
-    font-style: italic;
-    margin-top: 5px;
-}
-
-.descripcion {
-    text-align: left;
-    line-height: 1.3;
-    margin: 20px 2px 30px;
-}
-
-.equipo {
+}footer {
     display: flex;
-    gap: 10px;
-    margin-bottom: 45px;
-}
-
-.tarjeta {
-    width: 33.33%;
-    border: 1px solid #555555;
-}
-
-.foto {
-    width: 100%;
-    height: 150px;
-    overflow: hidden;
-}
-
-.foto img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-}
-
-.contenido {
-    padding: 8px;
-    font-size: 12px;
-}
-
-.contenido h4 {
-    font-size: 10px;
-}
-
-.contenido h3 {
-    font-size: 14px;
-    color: #555555;
-}
-
-.contenido a {
-    color: #555555;
-    text-decoration: none;
-}
-
-.footer {
-    display: flex;
+    flex-wrap: wrap;
     justify-content: space-between;
-    gap: 30px;
-    margin: 0 5% 45px;
+    padding: 40px 5%;
+    background-color: white;
 }
 
 .suscripcion {
-    width: 48%;
-}
-
-.suscripcion h2 {
-    font-size: 17px;
-    font-style: italic;
+    width: 45%;
+    padding-bottom: 30px;
 }
 
 .suscripcion input {
-    width: 100%;
-    height: 20px;
-    border: 1px solid #555555;
+    width: 97%;
+    padding: 10px;
 }
 
 .suscripcion button {
     display: block;
     margin: 10px 0 0 auto;
-    width: 80px;
 }
 
 .enlaces {
     display: flex;
     justify-content: space-between;
-    width: 48%;
-    gap: 15px;
-}
+    flex: .75;
+    gap: 20px;
 
-.enlaces h4 {
-    font-size: 11px;
 }
 
 .enlaces a {
     display: block;
-    color: #666666;
+    color: #555555;
     text-decoration: none;
-    font-size: 11px;
+    font-size: 12px;
     margin-bottom: 12px;
 }
 
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid #dddddd;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.footer h2 {
+    color: #ed6b5d;
+    font-size: 20px;
+}
+
+
+.sobre-nosotros {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 50px 20px;
+}
+
+.articulos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding: 50px 4%;
+    text-align: center;
+}
 footer {
     display: flex;
-    align-items: center;
+    flex-wrap: wrap;
     justify-content: space-between;
-    padding: 10px 3%;
-    font-size: 11px;
+    padding: 40px 5%;
+    background-color: white;
 }
 
-footer h2 {
-    color: dark orange;
-    font-size: 18px;
+.suscripcion {
+    width: 45%;
+    padding-bottom: 30px;
 }
 
-.redes {
+.suscripcion input {
+    width: 97%;
+    padding: 10px;
+}
+
+.suscripcion button {
+    display: block;
+    margin: 10px 0 0 auto;
+}
+
+.enlaces {
     display: flex;
-    gap: 12px;
+    justify-content: space-between;
+    flex: .75;
+    gap: 20px;
+
 }
 
-.redes a {
+.enlaces a {
+    display: block;
     color: #555555;
     text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 12px;
 }
 
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid #dddddd;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.footer h2 {
+    color: #ed6b5d;
+    font-size: 20px;
+}
+
+.articulos img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+footer {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 40px 5%;
+    background-color: white;
+}
+
+.suscripcion {
+    width: 45%;
+    padding-bottom: 30px;
+}
+
+.suscripcion input {
+    width: 97%;
+    padding: 10px;
+}
+
+.suscripcion button {
+    display: block;
+    margin: 10px 0 0 auto;
+}
+
+.enlaces {
+    display: flex;
+    justify-content: space-between;
+    flex: .75;
+    gap: 20px;
+
+}
+
+.enlaces a {
+    display: block;
+    color: #555555;
+    text-decoration: none;
+    font-size: 12px;
+    margin-bottom: 12px;
+}
+
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    border-top: 1px solid #dddddd;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+.footer h2 {
+    color: #ed6b5d;
+    font-size: 20px;
+}
