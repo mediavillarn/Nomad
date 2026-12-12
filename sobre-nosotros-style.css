@@ -5,7 +5,7 @@
 body {
     margin: 0;
     font-family: Arial, sans-serif;
-    color: #555;
+    color: #555555;
     background-color: white;
 }
 
@@ -30,7 +30,7 @@ nav {
 }
 
 nav a {
-    color: #555;
+    color: #555555;
     text-decoration: none;
 }
 
@@ -103,7 +103,7 @@ main {
 
 .tarjeta {
     width: 33.33%;
-    border: 1px solid #555;
+    border: 1px solid #555555;
 }
 
 .foto {
@@ -129,11 +129,11 @@ main {
 
 .contenido h3 {
     font-size: 14px;
-    color: #555;
+    color: #555555;
 }
 
 .contenido a {
-    color: #555;
+    color: #555555;
     text-decoration: none;
 }
 
@@ -156,7 +156,7 @@ main {
 .suscripcion input {
     width: 100%;
     height: 20px;
-    border: 1px solid #555;
+    border: 1px solid #555555;
 }
 
 .suscripcion button {
@@ -178,7 +178,7 @@ main {
 
 .enlaces a {
     display: block;
-    color: #666;
+    color: #666666;
     text-decoration: none;
     font-size: 11px;
     margin-bottom: 12px;
@@ -203,7 +203,7 @@ footer h2 {
 }
 
 .redes a {
-    color: #555;
+    color: #555555;
     text-decoration: none;
 }
 
