@@ -5,7 +5,7 @@
 body {
     font-family: Arial, sans-serif;
     margin: 0;
-    color: #333333;
+    color: #333;
 }
 
 header {
@@ -22,13 +22,13 @@ header h1 {
 
 nav a {
     text-decoration: none;
-    color: #555555;
+    color: #555;
     margin: 0 10px;
 }
 
-header button, footer button, form button {
-    background-color: #444444;
-    color: #ffffff;
+header button, footer button {
+    background-color: #444;
+    color: #fff;
     padding: 8px 16px;
     border: none;
     border-radius: 4px;
@@ -41,59 +41,47 @@ header button, footer button, form button {
     object-fit: cover;
 }
 
-.contacto-contenedor {
-    display: flex;
-    align-items: flex-start;
-    gap: 50px;
-    max-width: 1000px;
-    margin: 60px auto;
+.intro-foro {
+    text-align: center;
+    margin: 50px auto 30px;
     padding: 0 20px;
 }
 
-.contacto-contenedor img {
-    width: 55%;
-    height: 450px;
-    object-fit: cover;
+.intro-foro h2 {
+    margin: 5px 0 10px;
 }
 
-.formulario-info {
-    width: 45%;
-    text-align: center;
+.temas-foro {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 50px;
+    max-width: 900px;
+    margin: 40px auto 80px;
+    padding: 0 20px;
 }
 
-.formulario-info h2 {
-    margin-top: 0;
+.temas-foro article {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+}
+
+.temas-foro span {
+    background-color: #e0e0e0;
+    padding: 12px;
+    border-radius: 6px;
     font-size: 18px;
 }
 
-form {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    margin-bottom: 30px;
+.temas-foro h3 {
+    margin: 0 0 8px;
+    font-size: 16px;
 }
 
-form input, form textarea {
-    width: 100%;
-    padding: 10px;
-    border: 1px solid #888888;
-    font-family: Arial, sans-serif;
-}
-
-form button {
-    width: 100%;
-    padding: 10px;
-}
-
-.formulario-info h3 {
-    font-size: 15px;
-    margin: 20px 0 8px;
-}
-
-.formulario-info p {
-    font-size: 14px;
-    color: #555555;
+.temas-foro p {
     margin: 0;
+    font-size: 14px;
+    color: #555;
     line-height: 1.5;
 }
 footer {
